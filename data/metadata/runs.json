@@ -1,0 +1,65 @@
+[
+  {
+    "run_id": "20250702-140216",
+    "method": "chadd",
+    "task": "detunings",
+    "role": "characterization",
+    "diagnostic_run": null,
+    "draft_figures": [
+      "2",
+      "3ab"
+    ]
+  },
+  {
+    "run_id": "20250702-145053",
+    "method": "chadd",
+    "task": "joint",
+    "role": "characterization",
+    "diagnostic_run": null,
+    "draft_figures": [
+      "3cd"
+    ]
+  },
+  {
+    "run_id": "20250709-181459",
+    "method": "mfa",
+    "task": "joint",
+    "role": "diagnostic",
+    "diagnostic_run": null,
+    "draft_figures": [
+      "5",
+      "6",
+      "7a"
+    ]
+  },
+  {
+    "run_id": "20250709-183133",
+    "method": "mfa",
+    "task": "joint",
+    "role": "post_correction",
+    "diagnostic_run": "20250709-181459",
+    "draft_figures": [
+      "7b"
+    ]
+  },
+  {
+    "run_id": "20250709-182627",
+    "method": "chadd",
+    "task": "detunings",
+    "role": "diagnostic",
+    "diagnostic_run": null,
+    "draft_figures": [
+      "4a"
+    ]
+  },
+  {
+    "run_id": "20250709-183822",
+    "method": "chadd",
+    "task": "detunings",
+    "role": "post_correction",
+    "diagnostic_run": "20250709-182627",
+    "draft_figures": [
+      "4b"
+    ]
+  }
+]
