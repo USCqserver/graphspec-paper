@@ -1,0 +1,13 @@
+{
+  "title": "Data Repository for \"GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring\"",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Brown, Amy F."
+    },
+    {
+      "name": "Lidar, Daniel A."
+    }
+  ],
+  "description": "Experimental datasets and three analysis notebooks reproducing the plots in GraphSpec: Whole-Chip Hamiltonian Spectroscopy by Graph Coloring."
+}
